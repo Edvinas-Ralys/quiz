@@ -11,6 +11,7 @@ HTML {
   background-color: $background;
   font-family: oswald;
   color: $text;
+  scroll-behavior: smooth;
 }
 #root {
   display: flex;
@@ -21,9 +22,14 @@ HTML {
   display: flex;
   justify-content: center;
   flex-direction: column;
+  gap: 50px;
+  padding-bottom: 50px;
 }
 .top {
   user-select: none;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
   .nav-bar {
     width: 100%;
     // border: 2px solid white;
@@ -62,14 +68,20 @@ HTML {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  gap: 50px;
 
   .quiz-card {
     border: 1px solid rgb(51, 48, 48);
-    padding: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    width: 150px;
     .content {
       display: flex;
       flex-direction: column;
       align-items: center;
+      gap: 15px;
       .title{
         font-size: 32px;
       }

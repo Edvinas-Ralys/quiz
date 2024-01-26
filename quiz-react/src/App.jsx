@@ -29,7 +29,6 @@ function App() {
     <div className="main">
       <Top />
       <QuizList />
-      <button onClick={reqCategory}>Require</button>
     </div>
   )
 }
