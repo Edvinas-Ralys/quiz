@@ -1,0 +1,29 @@
+$button: #77e4ef;
+$buttonHover: #3aa6b3;
+
+button {
+  background-color: $button;
+  width: fit-content;
+  padding-bottom: 6px;
+  padding-top: 3px;
+  padding-left: 17px;
+  padding-right: 17px;
+  border: none;
+  border-radius: 2rem;
+  user-select: none;
+  font-family: oswald;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+  &:hover {
+    background-color: $buttonHover;
+    transition: 0.2s ease-in-out;
+  }
+  &:active {
+    transform: scale(0.97);
+    transition: 0.1s ease-in-out;
+  }
+}
