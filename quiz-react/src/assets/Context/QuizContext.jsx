@@ -11,6 +11,7 @@ export const QuizInformationProvider = ({ children }) => {
     dificulty: ``,
   })
   const [quizToDisplay, setQuizToDisplay] = useState(null)
+  const [currentQuiz, setCurrentQuiz] = useState([])
 
   const startQuiz = _ => {
     axios
@@ -40,7 +41,7 @@ export const QuizInformationProvider = ({ children }) => {
 
   return (
     <QuizInformation.Provider
-      value={{ quizInfo, setQuizInfo, startQuiz, quizToDisplay, setQuizToDisplay }}
+      value={{ quizInfo, setQuizInfo, startQuiz, quizToDisplay, setQuizToDisplay, currentQuiz, setCurrentQuiz }}
     >
       {children}
     </QuizInformation.Provider>
