@@ -1,11 +1,11 @@
 import { useContext } from "react"
 import { Link, Route, Routes} from "react-router-dom"
 import { QuizInformation } from "../../../assets/Context/QuizContext"
-import QuizDisplay from "../Quiz/QuizDisplay"
+
 
 
 function QuizCard({ quiz }) {
-  const { setQuizInfo, quizInfo } = useContext(QuizInformation)
+  const { setQuizInfo, quizInfo, startQuiz } = useContext(QuizInformation)
 
   return (
 
@@ -54,7 +54,7 @@ function QuizCard({ quiz }) {
               >
                 Cancel
               </button>
-              <Link to="/quiz"><button>Start</button></Link>
+              <Link to="/quiz"><button onClick={startQuiz}>Start</button></Link>
 
 
             </div>

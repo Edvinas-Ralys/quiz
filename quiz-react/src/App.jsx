@@ -16,7 +16,7 @@ function App() {
         <Top />
         <Routes>
           <Route path="/" element={<QuizList />} />
-          <Route path="quiz" element={<QuizDisplay/>}/>
+          <Route path="quiz" element={<QuizDisplay />} />
         </Routes>
       </QuizInformationProvider>
     </div>

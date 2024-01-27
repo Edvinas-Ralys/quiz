@@ -7,6 +7,11 @@ $button: #77e4ef;
 $secondary: #9a138f;
 $accent: #e73b5d;
 
+a {
+  text-decoration: none;
+  color: $text ;
+}
+
 HTML {
   background-color: $background;
   font-family: oswald;
