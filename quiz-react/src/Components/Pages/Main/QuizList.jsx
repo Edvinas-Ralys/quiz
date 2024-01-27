@@ -1,5 +1,5 @@
 import React from "react"
-import { categories } from "./Categories/categories"
+import { categories } from "../../Categories/categories"
 import QuizCard from "./QuizCard"
 
 function QuizList() {

@@ -6,7 +6,7 @@ function Top() {
   return (
     <div className='top'>
         <Navbar />
-        <Hero />
+
     </div>
   )
 }
